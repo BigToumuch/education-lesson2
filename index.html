@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test</title>
+  </head>
+  <body>
+    <!-- Звичайна таблиця де команди: 
+     <table>  - визначає всю таблицю, контейнер для контенту.
+     <tr> - рядок таблиці (table row). Не може бути порожнім, повинен містити хоча б одну клітинку.
+     <td> - клітинка таблиці (table data). Можна використовувати тільки всередині рядка. У кожному рядку таблиці повинна бути однакова кількість клітинок.     -->
+    <section>
+      <h2>таблиця1</h2>
+      <table>
+        <tr>
+          <td>433</td>
+          <td>Київ - Ковель</td>
+          <td>5 годин</td>
+        </tr>
+        <tr>
+          <td>701</td>
+          <td>Харків - Дніпро</td>
+          <td>7 годин</td>
+        </tr>
+        <tr>
+          <td>258</td>
+          <td>Львів - Одеса</td>
+          <td>4 години</td>
+        </tr>
+      </table>
+    </section>
+    <!-- Таблиця+нова команда:
+     <th> (table header) - семантичним тегом клітинки-заголовка. За замовчуванням текст всередині <th> виділяється жирним і центрується.  -->
+    <section>
+      <h2>таблиця із заголовком</h2>
+      <table>
+        <tr>
+          <th>Номер</th>
+          <th>Маршрут</th>
+          <th>Час у дорозі</th>
+        </tr>
+        <tr>
+          <td>433</td>
+          <td>Київ - Ковель</td>
+          <td>5 годин</td>
+        </tr>
+        <tr>
+          <td>701</td>
+          <td>Харків - Дніпро</td>
+          <td>7 годин</td>
+        </tr>
+        <tr>
+          <td>258</td>
+          <td>Львів - Одеса</td>
+          <td>4 годин</td>
+        </tr>
+      </table>
+    </section>
+    <!-- Таблиця із секціями де:
+     <thead> - шапка, обгортає групу рядків таблиці в області заголовка.
+     <tbody> - тіло, обгортає основну групу рядків таблиці.
+     <tfoot> - підвал, означає групу рядків таблиці в області нижнього колонтитула. -->
+    <section>
+      <h2>таблиця із сеціями</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Номер</th>
+            <th>Маршрут</th>
+            <th>Час у дорозі</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>433</td>
+            <td>Київ - Ковель</td>
+            <td>5 годин</td>
+          </tr>
+          <tr>
+            <td>701</td>
+            <td>Харків - Дніпро</td>
+            <td>7 годин</td>
+          </tr>
+          <tr>
+            <td>258</td>
+            <td>Львів - Одеса</td>
+            <td>4 годин</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <!-- Спеціальний табличний тег <caption>, який повинен розташовуватися всередині таблиці, найпершим елементом. -->
+    <section>
+      <h2>таблиця із заголовком</h2>
+      <table>
+        <caption>
+          Train schedule
+        </caption>
+        <thead>
+          <tr>
+            <th>Train number</th>
+            <th>Route</th>
+            <th>Travel time</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>433</td>
+            <td>London - Paris</td>
+            <td>5 hours</td>
+          </tr>
+          <tr>
+            <td>701</td>
+            <td>New York - Chicago</td>
+            <td>7 hours</td>
+          </tr>
+          <tr>
+            <td>258</td>
+            <td>Oslo - Warsaw</td>
+            <td>4 hours</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <!-- Для того щоб розширити клітинку за горизонталлю, використовується атрибут colspan, за вертикаллю - rowspan. -->
+    <section>
+      <h2>Таблиця із групуванням клітинок</h2>
+      <table>
+        <thead>
+          <tr>
+            <th rowspan="2">Cloud service</th>
+            <th colspan="3">Statistics</th>
+          </tr>
+          <tr>
+            <th>Users</th>
+            <th>Visits</th>
+            <th>Volume</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Google</td>
+            <td>12000</td>
+            <td>307000</td>
+            <td>1000 Tb</td>
+          </tr>
+          <tr>
+            <td>Amazon</td>
+            <td>9000</td>
+            <td>200500</td>
+            <td>800 Tb</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <!-- Тег <dl> (description list) - це контейнер для списку пар термінів та їх описів, тобто словник. 
+        Для розмітки термінів існує тег <dt>, а для описів - <dd>. 
+        Використовується для розмітки списку визначень, наприклад для створення глосарію, телефонного довідника тощо. -->
+    <section>
+      <h2>Розмітка тексту</h2>
+      <dl>
+        <dt>JPEG</dt>
+        <dd>
+          Large files that do not require transparent backgrounds or animations.
+          This format is ideal for vivid photorealistic photographs as it can
+          contain millions of colors.
+        </dd>
+
+        <dt>PNG</dt>
+        <dd>
+          Has an additional parameter for describing transparency - the alpha
+          channel. Suitable for images with transparent or monochrome
+          backgrounds. Used for icons and decorative items.
+        </dd>
+
+        <dt>webP</dt>
+        <dd>
+          A replacement format for PNG and JPEG, but with incomplete browser
+          support. When equal image quality, the compressed files will be
+          smaller than PNG and JPEG on average by 25%.
+        </dd>
+      </dl>
+    </section>
+    <!-- Універсальний контейнер для дрібного текстового контенту, наприклад окремих слів, частин слів або цілих фраз всередині текстового масиву. 
+    Аналогічно тегу <div>, не має жодного семантичного значення і використовується для додаткової стилізації. -->
+    <section>
+      <h2>тег span</h2>
+      <p>
+        Тег <span class="accent">span</span> - це універсальний контейнер для
+        дрібного текстового контенту.
+      </p>
+    </section>
+    <!-- За замовчуванням браузер ігнорує перенесення рядків і більше одного пробілу підряд. 
+     Цей тег дозволяє додати переформатований текст з примусовими перенесеннями рядків. Наприклад, розмітка тексту пісні або вірша. -->
+    <section>
+      <h2>тег pre</h2>
+      <pre>
+  Wyatt resteth here, that quick could never rest;
+  Whose heavenly gifts increased by disdain,
+  And virtue sank the deeper in his breast;
+  Such profit he by envy could obtain.
+</pre
+      >
+
+      <pre>
+  A head where wisdom mysteries did frame,
+  Whose hammers beat still in that lively brain
+  As on a stithy where that some work of fame
+  Was daily wrought, to turn to Britain's gain.
+</pre
+      >
+
+      <pre>
+  A visage stern and mild, where both did grow,
+  Vice to contemn, in virtue to rejoice;
+  Amid great storms, whom grace assured so
+  To live upright and smile at fortune's choice.
+</pre
+      >
+    </section>
+    <section>
+      <h2>теги sup і sub</h2>
+      <p>Formula of water - H<sub>2</sub>O sub</p>
+
+      <p>Total area of the room - 150м<sup>2</sup>. sup</p>
+
+      <p>Solve the equation a<sup>3</sup>+a<sup>2</sup>=4 sup</p>
+    </section>
+    <section>
+      <h2>Тег time</h2>
+      <p>
+        Останні новини на
+        <time datetime="2019-12-14">14 грудня 2019 року</time>.
+      </p>
+
+      <p>
+        Засідання відбулося об
+        <time datetime="2018-07-14T11:30">11:30 ранку</time>.
+      </p>
+    </section>
+    <!-- Призначений для зберігання контактної інформації про автора статті, блоку інформації або веб-сторінки загалом. 
+    Контактна інформація може бути в будь-який відповідній формі, наприклад, фізична адреса, адреса електронної пошти, посилання на сайт, номер телефону, тег соцмережі. -->
+    <section>
+      <h2>тег address</h2>
+      <address>
+        м. Київ, <br />
+        Бульвар Лесі Українки, б. 26, <br />
+        4й поверх офіс 427
+      </address>
+
+      <address>
+        <a href="mailto:mango@mail.pig">mango@mail.pig</a>
+        <a href="tel:+1112223344">(111) 222-33-44</a>
+      </address>
+    </section>
+    <!-- Тег <strong> семантично підкреслює текст як важливий і вказує, що це важливе слово або фраза. 
+        Наприклад, виділити попередження або будь-яку частину тексту, на яку користувач повинен насамперед звернути увагу.
+        Тег <b> (скорочено від bold) робить текст тільки візуально жирним, привертаючи увагу, але не надаючи особливої важливості. -->
+    <section>
+      <h2>Теги strong і b</h2>
+      <h3>strong</h3>
+      <p>
+        <strong>Увага!</strong> Завершується термін підписки.
+        <strong>Обліковий запис буде призупинений.</strong> Будь-ласка,
+        продовжіть підписку або зв'яжіться зі службою підтримки.
+      </p>
+      <h3>b /b</h3>
+      <p>
+        <b>Увага!</b> Завершується термін підписки.
+        <b>Обліковий запис буде призупинений.</b> Будь-ласка, продовжіть
+        підписку або зв'яжіться зі службою підтримки.
+      </p>
+    </section>
+    <!-- Тег <em> (скорочено від emphasis) семантично виділяє текст, на який зроблений особливий акцент, що змінює зміст фрази. Наприклад, можна виділити сарказм.
+         Тег <i> (скорочено від italic) робить текст тільки візуально курсивним, привертаючи увагу, але не надаючи особливої важливості. Наприклад, виділити терміни в реченні. -->
+    <section>
+      <h2>Теги em і i /i</h2>
+      <p>Я <em>в повному захваті</em>, коли затримують зарплату! через em</p>
+      <p>Я <i>в повному захваті</i>, коли затримують зарплату! через i</p>
+    </section>
+    <!-- Символьні підстановки - це спеціальні рядки, що перетворюються браузерами в символи. Підстановку можна здійснити декількома способами.
+     &мнемокод; - вставлення символу за його «мнемокодом», тобто іменем
+     &#КОД10; - вставлення символу за його десятковим кодом
+     &#xКОД16; - вставлення символу за його шістнадцятковим кодом -->
+    <section>
+      <h2>Символьні підстановки</h2>
+      <p>Всі права захищені &copy; Lex, 2020</p>
+      <p>Всі права захищені &#169; Lex, 2020</p>
+      <p>Всі права захищені &#xa9; Lex, 2020</p>
+      <!-- замість символів "<" і ">", необхідно використовувати символьні підстановки &lt; і &gt;. -->
+      <p>
+        Для напівжирного тексту, виділіть його тегами &lt;strong&gt; і
+        &lt;/strong&gt;.
+      </p>
+    </section>
+    <section>
+      <h2>Відео та аудіо</h2>
+      <video
+        src="video/Cristiano-Ronaldo-Siuuu.mp4"
+        poster="data:image/jpeg;base64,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"
+        width="640"
+        controls
+        loop
+        preload="auto"
+      ></video>
+      <audio
+        src="audio/Rick Astley - Never Gonna Give You Up.mp3"
+        controls
+        preload="auto"
+      ></audio>
+      <!-- Якщо браузер дуже старий і не підтримує HTML5 медіаконтент, потрібно сказати про це користувачеві. 
+       Для цього, всередині тегів <video> або <audio>, після всіх тегів <source> додамо рядок тексту, який браузер відобразить, якщо не підтримує медіаконтент. -->
+      <h3>Підтримка старих браузерів</h3>
+      <video
+        poster="https://images.pexels.com/photos/595804/pexels-photo-595804.jpeg?w=640"
+        width="640"
+        controls
+      >
+        <source
+          src="http://techslides.com/demos/sample-videos/small.webm"
+          type="video/webm"
+        />
+        <source
+          src="http://techslides.com/demos/sample-videos/small.mp4"
+          type="video/mp4"
+        />
+        <source
+          src="http://techslides.com/demos/sample-videos/small.ogg"
+          type="video/ogg"
+        />
+
+        Your browser does not support the <code>video</code> element.
+      </video>
+
+      <audio controls>
+        <source src="song.mp3" type="audio/mpeg" />
+        <source src="song.ogg" type="audio/ogg" />
+
+        Your browser does not support the <code>audio</code> element.
+      </audio>
+    </section>
+  </body>
+</html>
